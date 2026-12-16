@@ -1,5 +1,0 @@
-faker
-bcrypt
-fastapi
-uvicorn
-pyjwt
